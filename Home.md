@@ -33,7 +33,7 @@ Follow these steps to launch the demo application:
 3. Let Gradle sync finish
 4. Click **Run 'app'** to build and launch the `app` module
 
-📱 *Ensure that your device supports ARCore if you are testing AR-related features.*
+📱 *Ensure that your device supports ARCore/AREngine if you are testing AR-related features.*
 
 ---
 
