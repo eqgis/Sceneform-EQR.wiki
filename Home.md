@@ -9,11 +9,13 @@ Welcome to **Sceneform-EQR**, a native Android 3D rendering toolkit extended fro
 The project is organized as follows:
 
 
+```
 ├─Eq-Renderer
 │  └─Android
 │      └─eq-renderer      # Rendering library based on Filament
 └─SampleProj
 └─app                 # Sample application project
+```
 
 
 
